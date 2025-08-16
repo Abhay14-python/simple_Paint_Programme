@@ -32,4 +32,8 @@ canvas.bind("<B1-Motion>" , draw)
 canvas.bind("<MouseWheel>" , change_width)
 canvas.pack(fill = "both" , expand = True)
 # run
+
 window.mainloop()
+
+
+print("Thanks for you support!")
